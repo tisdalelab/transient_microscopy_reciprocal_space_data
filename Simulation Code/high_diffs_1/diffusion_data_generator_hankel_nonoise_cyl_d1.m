@@ -1,7 +1,11 @@
 %%=========================================================================
 % This code was written by Thomas J. Sheehan, MIT 2026
 % Copyright MIT 2026
+% This code corresponds to the manuscript "Analysis of Transient Microscopy
+% Data in Reciprocal Space" which can be found at 
+% https://arxiv.org/abs/2610.23756
 %%=========================================================================
+
 %% overall parameters
 trials = 1;
 profiles_to_run = [1 2 3];
