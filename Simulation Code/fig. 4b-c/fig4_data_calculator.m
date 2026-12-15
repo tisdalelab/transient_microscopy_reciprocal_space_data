@@ -1,3 +1,6 @@
+% This code was written by Thomas J. Sheehan, MIT 2026
+% Copyright MIT 2026
+
 load("solved_data_sets.mat",  "puredatasets");
 Mag = 495; % magnification factor
 posdiffs = squeeze(puredatasets(1, end, end-5:end-4) - puredatasets(1, 1, end-5:end-4));

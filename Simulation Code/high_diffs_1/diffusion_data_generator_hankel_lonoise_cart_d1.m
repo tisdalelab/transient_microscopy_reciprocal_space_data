@@ -1,3 +1,7 @@
+%%=========================================================================
+% This code was written by Thomas J. Sheehan, MIT 2026
+% Copyright MIT 2026
+%%=========================================================================
 %% overall parameters
 trials = 100;
 profiles_to_run = [1 2 3];

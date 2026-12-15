@@ -1,3 +1,6 @@
+% This code was written by Thomas J. Sheehan, MIT 2026
+% Copyright MIT 2026
+
 function voigt = genvoigt(gamma, sigma, center, xvec)
 % GENVOIGT  Generate a (peak-normalized) Voigt profile.
 %
